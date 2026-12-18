@@ -10,7 +10,7 @@ working-group discussion.
 
 ### Actor-signed hop proofs
 
-- **[OAuth Actor-Signed Hop Proofs](../draft-mcguinness-oauth-actor-proofs.md)**:
+- **[OAuth Actor-Signed Hop Proofs](https://github.com/mcguinness/draft-mcguinness-oauth-actor-proofs/blob/main/draft-mcguinness-oauth-actor-proofs.md)**:
   graduated from this directory to a full draft at the repository root.
   Adds actor-side cryptographic non-repudiation alongside AS-signed
   receipts: at each hop, the actor being added signs a proof attesting
@@ -22,7 +22,7 @@ working-group discussion.
 
 ### Authority bounds
 
-- **[OAuth Actor Chain Authority Bounds](../draft-mcguinness-oauth-actor-authority-bounds.md)**:
+- **[OAuth Actor Chain Authority Bounds](https://github.com/mcguinness/draft-mcguinness-oauth-actor-authority-bounds/blob/main/draft-mcguinness-oauth-actor-authority-bounds.md)**:
   graduated from this directory to a full draft at the repository root.
   Records and verifies how authority changes at each hop, not just which
   actor hop was added: `scope` and `authorization_details` do not expand
